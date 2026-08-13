@@ -1,0 +1,12 @@
+# Codex 工具内部文件
+.agents/
+.codex/
+
+# 编辑器 / 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 数据文件（工具生成的本地数据）
+*.json.bak
+
